@@ -20,11 +20,6 @@ _site/
 *.user
 *.suo
 
-# VSCode (share workspace settings and extensions)
-.vscode/*
-!.vscode/settings.json
-!.vscode/extensions.json
-
 # OS
 .DS_Store
 Thumbs.db
